@@ -1,0 +1,77 @@
+### Add Doctor
+POST http://localhost:5000/api/doctors
+Content-Type: application/json
+
+{
+  "name": "Dr. Robert Wilson",
+  "email": "robert.wilson@mediflow.com",
+  "phone": "9876543210",
+  "specialization": "Cardiologist",
+  "department": "Cardiology",
+  "experience": 12,
+  "qualification": "MBBS, MD Cardiology",
+  "availableDays": [
+    "Monday",
+    "Wednesday",
+    "Friday"
+  ],
+  "availableTime": "10:00 AM - 2:00 PM",
+  "status": "Active"
+}
+
+### Get All Doctors
+GET http://localhost:5000/api/doctors
+
+### Get Doctor By ID
+GET http://localhost:5000/api/doctors/6a776ec4ea43529129505253
+
+### Update Doctor
+PUT http://localhost:5000/api/doctors/6a776ec4ea43529129505253
+Content-Type: application/json
+
+{
+  "experience": 13,
+  "availableTime": "09:00 AM - 01:00 PM",
+  "status": "Active"
+}
+
+### Delete Doctor
+DELETE http://localhost:5000/api/doctors/6a776ec4ea43529129505253
+
+### Add Doctor
+POST http://localhost:5000/api/doctors
+Content-Type: application/json
+
+{
+  "name": "Dr. Robert Wilson",
+  "email": "robert.wilson@mediflow.com",
+  "phone": "9876543210",
+  "specialization": "Cardiologist",
+  "department": "Cardiology",
+  "experience": 13,
+  "qualification": "MBBS, MD Cardiology",
+  "availableDays": [
+    "Monday",
+    "Wednesday",
+    "Friday"
+  ],
+  "availableTime": "09:00 AM - 01:00 PM",
+  "status": "Active"
+}
+
+### Doctor Login
+
+POST http://localhost:5000/api/doctors/login
+Content-Type: application/json
+
+{
+  "email": "sarah.johnson@mediflow.com",
+  "password": "doctor123"
+}
+
+### Get Doctor Appointments
+
+GET http://localhost:5000/api/appointments/doctor
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N0b3JJZCI6IjZhNzc4MDAzNTdmNWUwNDliZTA4NDYxYyIsImlhdCI6MTc4NjIxODQ0NSwiZXhwIjoxNzg2MzA0ODQ1fQ.RDWYxPokpbOYwHr-_fohcTns_3b2COLwhJSO6AyCoJo
+
+
